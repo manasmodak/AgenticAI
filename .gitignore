@@ -1,0 +1,34 @@
+# Exclude environment files
+.env
+.env.*
+
+# Exclude Python cache files
+__pycache__/
+*.pyc
+*.pyo
+
+# Exlude pip installation for Windows
+
+# Exclude logs
+*.log
+
+# Exclude system files
+.DS_Store
+Thumbs.db
+
+# Exclude temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+
+# Exclude IDE-specific files
+.vscode/
+.idea/
+
+# Exclude Node.js dependencies
+node_modules/
+
+# Exclude build artifacts
+dist/
+build/
